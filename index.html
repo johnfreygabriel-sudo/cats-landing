@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cats — The Internet's Rulers</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #0f0f0f;
+      color: #f0f0f0;
+      min-height: 100vh;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.5rem 3rem;
+      border-bottom: 1px solid #222;
+    }
+
+    nav .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+
+    nav .logo span { color: #f5a623; }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+    }
+
+    nav ul a {
+      color: #aaa;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    nav ul a:hover { color: #fff; }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 6rem 2rem;
+      background: radial-gradient(ellipse at center, #1a1a2e 0%, #0f0f0f 70%);
+    }
+
+    .hero .emoji { font-size: 5rem; margin-bottom: 1.5rem; }
+
+    .hero h1 {
+      font-size: clamp(2.5rem, 6vw, 5rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -2px;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero h1 span { color: #f5a623; }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #999;
+      max-width: 560px;
+      line-height: 1.7;
+      margin-bottom: 2.5rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.85rem 2.2rem;
+      background: #f5a623;
+      color: #000;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    .btn:hover { transform: scale(1.05); background: #ffb83f; }
+
+    .facts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+      padding: 4rem 3rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: #161616;
+      border: 1px solid #222;
+      border-radius: 16px;
+      padding: 2rem;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .card:hover { border-color: #f5a623; transform: translateY(-4px); }
+
+    .card .icon { font-size: 2.5rem; margin-bottom: 1rem; }
+
+    .card h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 0.6rem;
+    }
+
+    .card p { color: #888; font-size: 0.95rem; line-height: 1.6; }
+
+    .gallery {
+      text-align: center;
+      padding: 3rem 2rem 5rem;
+    }
+
+    .gallery h2 {
+      font-size: 2rem;
+      font-weight: 800;
+      margin-bottom: 2rem;
+    }
+
+    .gallery h2 span { color: #f5a623; }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .gallery-item {
+      background: #161616;
+      border: 1px solid #222;
+      border-radius: 12px;
+      padding: 3rem 1rem;
+      font-size: 4rem;
+      transition: transform 0.2s;
+      cursor: default;
+    }
+
+    .gallery-item:hover { transform: scale(1.08); }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      border-top: 1px solid #222;
+      color: #444;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo"><span>🐱</span> CatWorld</div>
+    <ul>
+      <li><a href="#facts">Facts</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <div class="emoji">🐈</div>
+    <h1>The Internet<br />Belongs to <span>Cats</span></h1>
+    <p>Mysterious. Majestic. Mischievous. Cats have ruled our hearts — and our feeds — for centuries. Welcome to their kingdom.</p>
+    <a href="#facts" class="btn">Explore Cat World</a>
+  </section>
+
+  <section class="facts" id="facts">
+    <div class="card">
+      <div class="icon">😴</div>
+      <h3>Sleep Champions</h3>
+      <p>Cats sleep 12–16 hours a day. They're not lazy — they're conserving energy for their next ambush of your ankles.</p>
+    </div>
+    <div class="card">
+      <div class="icon">📡</div>
+      <h3>Supersonic Hearing</h3>
+      <p>Cats can rotate their ears 180° and hear frequencies up to 65,000 Hz. Your secrets are not safe.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🌙</div>
+      <h3>Night Vision</h3>
+      <p>Cats need just one-sixth the light humans do to see in the dark. They were built for midnight chaos.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🗣️</div>
+      <h3>Talking to You</h3>
+      <p>Adult cats only meow at humans — not other cats. Every meow is a message crafted specifically for you.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🌍</div>
+      <h3>600 Million Strong</h3>
+      <p>There are an estimated 600 million domestic cats worldwide. The revolution is already here.</p>
+    </div>
+    <div class="card">
+      <div class="icon">💊</div>
+      <h3>Healing Purrs</h3>
+      <p>A cat's purr vibrates at 25–50 Hz — a frequency proven to promote bone healing and reduce stress.</p>
+    </div>
+  </section>
+
+  <section class="gallery" id="gallery">
+    <h2>A <span>Purrfect</span> Gallery</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item">🐱</div>
+      <div class="gallery-item">🐈</div>
+      <div class="gallery-item">🐈‍⬛</div>
+      <div class="gallery-item">😺</div>
+      <div class="gallery-item">😸</div>
+      <div class="gallery-item">😻</div>
+      <div class="gallery-item">🙀</div>
+      <div class="gallery-item">😹</div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2026 CatWorld — Built with love and fur.
+  </footer>
+
+</body>
+</html>
